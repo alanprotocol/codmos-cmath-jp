@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CODMOS CMATH — 算数を、ゲームのように。</title>
+  <meta name="description" content="思考力を育む算数、CODMOS CMATH。韓国最大規模の思考力数学カリキュラムを基盤に、英国・米国の教育課程に完全対応。" />
+  <meta name="theme-color" content="#000814" />
+  <meta property="og:title" content="CODMOS CMATH — 算数を、ゲームのように。" />
+  <meta property="og:description" content="思考力を育む算数、CODMOS CMATH。韓国最大規模の思考力数学カリキュラムを基盤に、英国・米国の教育課程に完全対応。" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand" aria-label="CODMOS CMATH">
+        <img src="assets/images/1.png" alt="CODMOS CMATH" class="nav__logo-img" />
+      </a>
+      <nav class="nav__menu" aria-label="メインメニュー">
+        <a href="#stats">実績</a>
+        <a href="#mission">特長</a>
+        <a href="#method">アプローチ</a>
+        <a href="#curriculum">カリキュラム</a>
+        <a href="#cta" class="nav__cta">先行アクセス</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="hero__inner">
+        <p class="hero__eyebrow reveal">思考力を育む算数、CODMOS CMATH</p>
+        <h1 class="hero__title reveal">
+          「考える」ことは難しいし、<br />
+          算数はつまらない。
+        </h1>
+        <p class="hero__sub reveal">
+          それはわかっています。<br />
+          <strong>だから算数を、<span class="gradient-text">ゲームのように</span>変えました。</strong>
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#cta" class="btn btn--primary">今すぐ先行アクセス</a>
+          <a href="#mission" class="btn btn--ghost">特長を見る ↓</a>
+        </div>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section id="stats" class="section stats">
+      <div class="stats__inner">
+        <div class="stats__header">
+          <p class="section__eyebrow reveal">Trusted Foundation</p>
+          <h2 class="section__title reveal">
+            韓国最大規模の<br />
+            <span class="gradient-text">思考力数学カリキュラム</span>を基盤に。
+          </h2>
+          <p class="section__lead reveal">
+            20年以上にわたって磨きあげられた、本物の学びを支える実績。
+          </p>
+        </div>
+        <div class="stats__grid">
+          <div class="stat reveal">
+            <div class="stat__num" data-count="430000" data-suffix="+">0</div>
+            <div class="stat__label">名以上の受講生</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat__num" data-count="160" data-suffix="+">0</div>
+            <div class="stat__label">校以上の数学専門教室</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat__num" data-count="760" data-suffix="+">0</div>
+            <div class="stat__label">冊以上の教材・副教材</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat__num" data-count="1200" data-suffix="+">0</div>
+            <div class="stat__label">件以上の学習アクティビティ</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3C ============ -->
+    <section id="three-c" class="section threec">
+      <div class="threec__inner">
+        <p class="section__eyebrow reveal">The 3C Framework</p>
+        <h2 class="section__title reveal">
+          大切なのは、<br />
+          「<span class="gradient-text">考える力</span>」を身につけること。
+        </h2>
+        <p class="section__lead reveal">
+          CODMOS CMATHで、子どもたちは次の3つの力を身につけていきます。
+        </p>
+
+        <div class="threec__grid">
+          <article class="threec__card reveal">
+            <div class="threec__num">01</div>
+            <h3 class="threec__title">Connection</h3>
+            <p class="threec__ja">つながり</p>
+            <p class="threec__desc">
+              つながりのある情報の中から、共通するパターンを見いだす力。
+            </p>
+          </article>
+          <article class="threec__card reveal">
+            <div class="threec__num">02</div>
+            <h3 class="threec__title">Creativity</h3>
+            <p class="threec__ja">創造性</p>
+            <p class="threec__desc">
+              複雑な問題に対して、創造的な解決策を生み出す力。
+            </p>
+          </article>
+          <article class="threec__card reveal">
+            <div class="threec__num">03</div>
+            <h3 class="threec__title">Cooperation</h3>
+            <p class="threec__ja">協働</p>
+            <p class="threec__desc">
+              協働的な問題解決のために、効果的に伝える力。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MISSION MATHABLE ============ -->
+    <section id="mission" class="section mission">
+      <div class="mission__inner">
+        <div class="mission__header">
+          <p class="section__eyebrow reveal">Mission Mathable</p>
+          <h2 class="section__title reveal">
+            ただ「勉強」するのではなく、<br />
+            <span class="gradient-text">体験型の遊び</span>で、算数を「実感」する。
+          </h2>
+          <p class="section__lead reveal">
+            CODMOS CMATHの宇宙（C-Verse）で、子どもたちは毎日、新しい発見の冒険に出かけます。
+          </p>
+        </div>
+
+        <div class="mission__content">
+          <div class="mission__device reveal">
+            <div class="device">
+              <div class="device__screen">
+                <div class="device__content" id="deviceContent">
+                  <div class="device__image" id="deviceImage" role="img" aria-label="CODMOS CMATH Interactive Math Games"></div>
+                  <div class="device__caption" id="deviceCaption">
+                    <span class="device__caption-label">Interactive Math Games</span>
+                    <span class="device__caption-title" id="deviceCaptionTitle">The Addition Riddle</span>
+                  </div>
+                </div>
+              </div>
+              <div class="device__dots" id="deviceDots"></div>
+            </div>
+          </div>
+          <div class="mission__features">
+            <article class="feature reveal">
+              <div class="feature__icon feature__icon--galaxy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5L19 19M5 19l2.5-2.5M16.5 7.5L19 5"/></svg>
+              </div>
+              <h3 class="feature__title">C-Verse</h3>
+              <p class="feature__desc">学びの宇宙へ、ようこそ。</p>
+            </article>
+            <article class="feature reveal">
+              <div class="feature__icon feature__icon--quest">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <h3 class="feature__title">Today's Quest</h3>
+              <p class="feature__desc">毎日のチャレンジを始めよう。</p>
+            </article>
+            <article class="feature reveal">
+              <div class="feature__icon feature__icon--map">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><path d="M12 3v18"/></svg>
+              </div>
+              <h3 class="feature__title">Galaxy Map</h3>
+              <p class="feature__desc">学びの銀河のすべての惑星を探検しよう。</p>
+            </article>
+            <article class="feature reveal">
+              <div class="feature__icon feature__icon--station">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+              </div>
+              <h3 class="feature__title">Cosmo Station</h3>
+              <p class="feature__desc">自分だけの宇宙の冒険をデザインしよう。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ METHOD ============ -->
+    <section id="method" class="section method">
+      <div class="method__inner">
+        <p class="section__eyebrow reveal">Our Approach</p>
+        <h2 class="section__title reveal">
+          思考力数学とは、真の<br />
+          「<span class="gradient-text">考える力</span>」を育むこと。
+        </h2>
+        <p class="section__lead reveal">
+          私たちが思考力を育むために実践している、4つのアプローチ。
+        </p>
+
+        <div class="method__list">
+          <div class="method__item reveal">
+            <div class="method__num">01</div>
+            <div class="method__body">
+              <h3>身近な素材で、数学的概念を導入。</h3>
+              <p>
+                数学的概念は、身近な日常の素材、引き込まれるストーリー、そして科学的な文脈を通じて、丁寧に導入されます。
+              </p>
+            </div>
+          </div>
+          <div class="method__item reveal">
+            <div class="method__num">02</div>
+            <div class="method__body">
+              <h3>体験型アクティビティで、繰り返し学ぶ。</h3>
+              <p>
+                算数の核となる概念を繰り返し多角的に触れることで、確かな定着を促す新鮮なアプローチを実現します。
+              </p>
+            </div>
+          </div>
+          <div class="method__item reveal">
+            <div class="method__num">03</div>
+            <div class="method__body">
+              <h3>既習の概念を「つなぐ」。</h3>
+              <p>
+                既習の数学的概念をつなぐことで、算数の体系的かつ一貫性のある理解を構築します。
+              </p>
+            </div>
+          </div>
+          <div class="method__item reveal">
+            <div class="method__num">04</div>
+            <div class="method__body">
+              <h3>段階的に、思考力を深める。</h3>
+              <p>
+                思考力は、基礎から発展的な問題解決へと段階的に深まり、複雑な問題にも自信をもって取り組む力を育みます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CURRICULUM ============ -->
+    <section id="curriculum" class="section curriculum">
+      <div class="curriculum__inner">
+        <p class="section__eyebrow reveal">Global Standards</p>
+        <h2 class="section__title reveal">
+          規定教育課程に、<span class="gradient-text">完全対応</span>。
+        </h2>
+        <p class="curriculum__sub reveal">
+          CODMOS CMATHは、英国および米国の教育課程に完全に対応しています。
+        </p>
+
+        <div class="curriculum__grid">
+          <article class="curriculum__card reveal">
+            <div class="curriculum__flag" aria-hidden="true">
+              <svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                <clipPath id="uk-a"><path d="M0 0v30h60V0z"/></clipPath>
+                <clipPath id="uk-b"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>
+                <g clip-path="url(#uk-a)">
+                  <path d="M0 0v30h60V0z" fill="#012169"/>
+                  <path d="m0 0 60 30m0-30L0 30" stroke="#fff" stroke-width="6"/>
+                  <path d="m0 0 60 30m0-30L0 30" clip-path="url(#uk-b)" stroke="#C8102E" stroke-width="4"/>
+                  <path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/>
+                  <path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/>
+                </g>
+              </svg>
+            </div>
+            <h3>英国ナショナル・カリキュラム</h3>
+            <p class="curriculum__range">Year 1 → 5</p>
+          </article>
+          <article class="curriculum__card reveal">
+            <div class="curriculum__flag" aria-hidden="true">
+              <svg viewBox="0 0 60 32" xmlns="http://www.w3.org/2000/svg">
+                <rect width="60" height="32" fill="#B22234"/>
+                <path d="M0 3.7h60M0 11h60M0 18.4h60M0 25.7h60" stroke="#fff" stroke-width="2.46"/>
+                <rect width="24" height="17.25" fill="#3C3B6E"/>
+              </svg>
+            </div>
+            <h3>米国コモン・コア・ステート・スタンダード</h3>
+            <p class="curriculum__range">Grade 1 → 4</p>
+          </article>
+        </div>
+
+        <div class="curriculum__domains reveal">
+          <h3 class="curriculum__domains-title">対応領域 — Core Domains</h3>
+          <div class="domains">
+            <div class="domain">
+              <span class="domain__ja">数と位取り</span>
+              <span class="domain__en">Number &amp; Place Value</span>
+            </div>
+            <div class="domain">
+              <span class="domain__ja">加法と減法</span>
+              <span class="domain__en">Addition &amp; Subtraction</span>
+            </div>
+            <div class="domain">
+              <span class="domain__ja">乗法と除法</span>
+              <span class="domain__en">Multiplication &amp; Division</span>
+            </div>
+            <div class="domain">
+              <span class="domain__ja">分数</span>
+              <span class="domain__en">Fractions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section id="cta" class="section cta">
+      <div class="cta__inner reveal">
+        <p class="cta__eyebrow">Early Access</p>
+        <h2 class="cta__title">
+          今すぐ、<br />
+          <span class="gradient-text">先行アクセス</span>を。
+        </h2>
+        <p class="cta__desc">
+          算数は、もっと楽しくなる。<br />
+          思考力は、もっと深まる。
+        </p>
+        <a href="https://biz.codmos.io/cmath" class="btn btn--primary btn--large" target="_blank" rel="noopener">
+          biz.codmos.io/cmath &nbsp;→
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">CODMOS CMATH</div>
+      <p class="footer__tag">Think. Play. Discover.</p>
+      <p class="footer__copy">© 2026 CODMOS. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
